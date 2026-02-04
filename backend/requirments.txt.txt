@@ -1,0 +1,8 @@
+pip install -r requirements.txt
+flask
+transformers
+torch
+Running on http://127.0.0.1:5000
+
+
+“The project uses a pre-trained transformer-based NLP model, DistilBERT, fine-tuned on the SST-2 sentiment dataset for classifying comments into positive, negative, and neutral categories.”
