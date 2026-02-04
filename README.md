@@ -42,18 +42,9 @@ Each YouTube comment is:
 2. Converted into numerical representations by the NLP model
 3. Classified as **Positive**, **Negative**, or **Neutral** based on the highest confidence score
 
-After classification, a **rule-based logic** compares the number of positive and negative comments
-to generate a feedback message:
-- If positive comments are higher → *“Good, keep going 👍”*
-- If negative comments are higher → *“You can definitely do better 💪”*
+
 
 ---
-
-
-
-
-
-
 \## Setup and Installation
 ## Setup and Installation Instructions
 
