@@ -1,38 +1,76 @@
-\# YouTube Comment Sentiment Analyzer
+# YouTube Comment Sentiment Analyzer
+
+## Project Overview
+This project is a **Chrome Extension** that extracts comments from the currently playing
+YouTube video, performs **sentiment analysis** using a Natural Language Processing (NLP) model,
+and displays **analytical insights with visualizations**.
+
+The comments are classified into:
+- Positive
+- Negative
+- Neutral
+
+Based on the dominant sentiment, the extension also provides a simple **motivational feedback message**.
+
+---
+
+## Technology Stack
+
+### Frontend (Chrome Extension)
+- HTML
+- CSS
+- JavaScript
+- Chrome Extension APIs
+- Chart.js (for visualizations)
+
+### Backend
+- Python
+- Flask
+
+### NLP / Machine Learning
+- Hugging Face Transformers
+- Pre-trained **DistilBERT** sentiment analysis model
+
+---
+
+## Sentiment Analysis Approach
+The sentiment analysis is performed using a **pre-trained transformer-based NLP model**
+(`distilbert-base-uncased-finetuned-sst-2-english`).
+
+Each YouTube comment is:
+1. Sent from the Chrome extension to a Flask backend
+2. Converted into numerical representations by the NLP model
+3. Classified as **Positive**, **Negative**, or **Neutral** based on the highest confidence score
+
+After classification, a **rule-based logic** compares the number of positive and negative comments
+to generate a feedback message:
+- If positive comments are higher → *“Good, keep going 👍”*
+- If negative comments are higher → *“You can definitely do better 💪”*
+
+---
 
 
 
-\## Project Overview
-
-A Chrome extension that analyzes the sentiment of YouTube comments using NLP techniques.
-
-
-
-\## Technology Stack
-
-\- JavaScript
-
-\- Python (for sentiment analysis)
-
-\- Chrome Extension APIs
-
-\- NLP libraries (e.g., NLTK / TextBlob / Transformers)
-
-
-
-\## Sentiment Analysis Approach
-
-The system collects YouTube comments and classifies them as positive, negative, or neutral using a sentiment analysis model.
 
 
 
 \## Setup and Installation
+## Setup and Installation Instructions
+
+### Backend Setup
+1. Navigate to the backend folder:
+   ```bash
+   cd backend
 
 1\. Clone the repository
 
 2\. Install dependencies
+pip install -r requirements.txt
+
 
 3\. Run the backend sentiment analyzer
+python app.py
+
 
 
 
@@ -52,13 +90,11 @@ The system collects YouTube comments and classifies them as positive, negative, 
 
 \## Demo Video
 
-(Add Google Drive / YouTube link here)
+https://drive.google.com/file/d/1bO-_IQGqdBaGl3BI2cnbHbLGbIwp0i4K/view?usp=drivesdk
 
 
 
-\## Screenshots
 
-(Optional)
 
 
 
